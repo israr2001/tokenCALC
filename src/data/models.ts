@@ -3,7 +3,7 @@ import type { ModelRecord } from './types'
 /**
  * Curated starter catalog. Rates are manual (not scraped).
  * Verify against each model's `sourceUrl` before treating as live.
- * lastVerified: 2026-07-22
+ * lastVerified: 2026-12-15
  */
 export const models: ModelRecord[] = [
   // —— OpenAI ——
@@ -300,8 +300,8 @@ export const models: ModelRecord[] = [
     apiModelId: 'gemini-2.5-pro',
     contextWindow: 1_000_000,
     pricing: {
-      inputPerMillion: 1.25,
-      outputPerMillion: 10,
+      inputPerMillion: 1,
+      outputPerMillion: 20,
       cachedInputPerMillion: 0.125,
       batchInputPerMillion: 0.625,
       batchOutputPerMillion: 5,
@@ -313,7 +313,7 @@ export const models: ModelRecord[] = [
       },
     },
     tokenizer: 'gemini',
-    lastVerified: '2026-07-22',
+    lastVerified: '2026-12-15',
     sourceUrl: 'https://ai.google.dev/gemini-api/docs/pricing',
   },
   {
@@ -324,14 +324,14 @@ export const models: ModelRecord[] = [
     apiModelId: 'gemini-2.5-flash',
     contextWindow: 1_000_000,
     pricing: {
-      inputPerMillion: 0.3,
-      outputPerMillion: 2.5,
-      cachedInputPerMillion: 0.03,
+      inputPerMillion: 0.1,
+      outputPerMillion: 0.4,
+      cachedInputPerMillion: 0.01,
       batchInputPerMillion: 0.15,
       batchOutputPerMillion: 1.25,
     },
     tokenizer: 'gemini',
-    lastVerified: '2026-07-22',
+    lastVerified: '2026-12-15',
     sourceUrl: 'https://ai.google.dev/gemini-api/docs/pricing',
   },
   {
@@ -422,12 +422,13 @@ export const models: ModelRecord[] = [
     apiModelId: 'deepseek-v4-flash',
     contextWindow: 1_000_000,
     pricing: {
-      inputPerMillion: 0.14,
-      outputPerMillion: 0.28,
-      cachedInputPerMillion: 0.0028,
+      inputPerMillion: 0.3,
+      outputPerMillion: 1.2,
+      cacheWritePerMillion: 0,
+      cachedInputPerMillion: 0.006,
     },
     tokenizer: 'approx',
-    lastVerified: '2026-07-22',
+    lastVerified: '2026-12-15',
     sourceUrl: 'https://api-docs.deepseek.com/quick_start/pricing',
   },
   {
@@ -438,12 +439,13 @@ export const models: ModelRecord[] = [
     apiModelId: 'deepseek-v4-pro',
     contextWindow: 1_000_000,
     pricing: {
-      inputPerMillion: 0.435,
-      outputPerMillion: 0.87,
-      cachedInputPerMillion: 0.003625,
+      inputPerMillion: 1.32,
+      outputPerMillion: 3.96,
+      cacheWritePerMillion: 0,
+      cachedInputPerMillion: 0.044,
     },
     tokenizer: 'approx',
-    lastVerified: '2026-07-22',
+    lastVerified: '2026-12-15',
     sourceUrl: 'https://api-docs.deepseek.com/quick_start/pricing',
   },
 
@@ -505,11 +507,12 @@ export const models: ModelRecord[] = [
     apiModelId: 'mistral-large-latest',
     contextWindow: 128_000,
     pricing: {
-      inputPerMillion: 0.5,
-      outputPerMillion: 1.5,
+      inputPerMillion: 0.7,
+      outputPerMillion: 2.1,
+      cachedInputPerMillion: 0.07,
     },
     tokenizer: 'approx',
-    lastVerified: '2026-07-22',
+    lastVerified: '2026-12-15',
     sourceUrl: 'https://mistral.ai/products/la-plateforme#pricing',
   },
   {
@@ -520,11 +523,12 @@ export const models: ModelRecord[] = [
     apiModelId: 'mistral-small-latest',
     contextWindow: 128_000,
     pricing: {
-      inputPerMillion: 0.06,
-      outputPerMillion: 0.18,
+      inputPerMillion: 0.15,
+      outputPerMillion: 0.6,
+      cachedInputPerMillion: 0.015,
     },
     tokenizer: 'approx',
-    lastVerified: '2026-07-22',
+    lastVerified: '2026-12-15',
     sourceUrl: 'https://mistral.ai/products/la-plateforme#pricing',
   },
   {
@@ -535,11 +539,12 @@ export const models: ModelRecord[] = [
     apiModelId: 'codestral-latest',
     contextWindow: 256_000,
     pricing: {
-      inputPerMillion: 1,
-      outputPerMillion: 3,
+      inputPerMillion: 0.3,
+      outputPerMillion: 0.9,
+      cachedInputPerMillion: 0.03,
     },
     tokenizer: 'approx',
-    lastVerified: '2026-07-22',
+    lastVerified: '2026-12-15',
     sourceUrl: 'https://mistral.ai/products/la-plateforme#pricing',
   },
   {
@@ -552,9 +557,10 @@ export const models: ModelRecord[] = [
     pricing: {
       inputPerMillion: 0.15,
       outputPerMillion: 0.15,
+      cachedInputPerMillion: 0.015,
     },
     tokenizer: 'approx',
-    lastVerified: '2026-07-22',
+    lastVerified: '2026-12-15',
     sourceUrl: 'https://mistral.ai/products/la-plateforme#pricing',
   },
 
